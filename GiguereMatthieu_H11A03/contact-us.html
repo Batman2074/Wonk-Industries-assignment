@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wonk Industries | Contact</title>
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles/main_styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <img class="logo" src="images/wonk_logo.png" alt="Wonk Industries logo: a drill bit beneath two curved blades">
+    <div class="brand">
+      <h1>Wonk Industries</h1>
+      <p class="tagline">There is always a robot up to doing the task!</p>
+      <p class="domain">wonkindustries.ca</p>
+    </div>
+
+    <nav id="topNav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about-us.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li class="desktop-only"><a href="other-products.html">Other Products</a></li>
+        <li class="desktop-only"><a href="staff.html">Staff</a></li>
+        <li class="desktop-only"><a href="testimonials.html">Testimonials</a></li>
+        <li class="desktop-only"><a href="links.html">Links</a></li>
+        <li class="desktop-only"><a href="contact-us.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Modes of contact</h2>
+      <p>Questions about our robots? Get in touch with the team.</p>
+      <p>WonkMail: <a href="mailto:contact@wonkindustries.ca">contact@wonkindustries.ca</a></p>
+      <p>Phone: 2174-564-734</p>
+      <p>Address: WonkWorld, district 1</p>
+    </section>
+
+    <section id="hours">
+      <h2>Hours of operation</h2>
+      <p>We are only open one day a week, so plan your visit for Wednesday!</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Hours of operation</caption>
+          <thead>
+            <tr>
+              <th scope="col">Day</th>
+              <th scope="col">Opening hours</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Monday and Tuesday</th>
+              <td>Closed</td>
+            </tr>
+            <tr>
+              <th scope="row">Wednesday</th>
+              <td><strong>8:00 to 14:25</strong></td>
+            </tr>
+            <tr>
+              <th scope="row">Thursday to Sunday</th>
+              <td>Closed</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="wide accent-box" id="contact-form">
+      <img class="accent" src="images/wonk_logo.png" alt="">
+      <h2>Send us a message</h2>
+
+      <form action="mailto:contact@wonkindustries.ca" method="post" enctype="text/plain">
+        <div class="field">
+          <label for="fullname">Full name:</label>
+          <input type="text" id="fullname" name="fullname" placeholder="Name" required>
+        </div>
+
+        <div class="field">
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" placeholder="Email" required>
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone number:</label>
+          <input type="tel" id="phone" name="phone" placeholder="Phone">
+        </div>
+
+        <div class="field">
+          <label for="reason">Reason for message:</label>
+          <select id="reason" name="reason" required>
+            <option value="">--Select One--</option>
+            <option value="rental">Robot rental</option>
+            <option value="purchase">Product purchase</option>
+            <option value="repair">Repair or support</option>
+            <option value="other">Something else</option>
+          </select>
+        </div>
+
+        <fieldset>
+          <legend>Type of farm</legend>
+          <div class="choices">
+            <label><input type="radio" name="farm" value="crops" required> Crops</label>
+            <label><input type="radio" name="farm" value="livestock"> Livestock</label>
+            <label><input type="radio" name="farm" value="orchard"> Orchard</label>
+            <label><input type="radio" name="farm" value="mixed"> Mixed</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Robots you are interested in</legend>
+          <div class="choices">
+            <label><input type="checkbox" name="robots" value="totebot"> Totebot</label>
+            <label><input type="checkbox" name="robots" value="haybot"> Haybot</label>
+            <label><input type="checkbox" name="robots" value="farmbot"> Farmbot</label>
+            <label><input type="checkbox" name="robots" value="drillbot"> DrillBot</label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" rows="6" placeholder="Message" required></textarea>
+        </div>
+
+        <div class="buttons">
+          <button type="submit">Send message</button>
+          <button type="reset">Clear</button>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <nav id="bottomNav" aria-label="Footer">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about-us.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="other-products.html">Other Products</a></li>
+        <li><a href="staff.html">Staff</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="links.html">Links</a></li>
+        <li><a href="contact-us.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="sources">
+      <h2>Image and media sources</h2>
+      <ul>
+        <li>Logo (wonk_logo.png):
+          https://www.pinterest.com/pin/logo-scrap-mechanic-graphic-design-png-free-download--279715826846360434/</li>
+        <li>farmbot-poster.jpg: screenshot taken by me in Scrap Mechanic (Axolot Games)</li>
+        <li>red-farmbot.jpg: screenshot taken by me in Scrap Mechanic (Axolot Games)</li>
+        <li>wonk-statue.jpg: screenshot taken by me in Scrap Mechanic (Axolot Games)</li>
+        <li>farmbot-field.jpg: screenshot taken by me in Scrap Mechanic (Axolot Games)</li>
+        <li>crops.jpg: screenshot taken by me in Scrap Mechanic (Axolot Games)</li>
+        <li>staff-1.png to staff-4.png: placeholder silhouettes drawn by me (to be replaced by the Lab 12 staff photos)</li>
+        <li>clip1.mp4, clip2.mp4, clip3.mp4: videos recorded for Lab 12 with the permission of the people shown</li>
+        <li>clip1-poster.jpg, clip2-poster.jpg, clip3-poster.jpg: frames taken from those videos</li>
+        <li>Favicon (favicon.png): made from the Wonk logo above</li>
+        <li>Exchange rate: approximate yen to Canadian dollar rate, December 14, 2026 (xe.com and wise.com)</li>
+      </ul>
+    </section>
+  </footer>
+</body>
+
+</html>
